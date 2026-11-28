@@ -6,6 +6,12 @@ Test any HTTP RAG API (JSON or `multipart/form-data` with PDF uploads), score re
 
 ---
 
+## Pipeline Overview
+
+![RAGBENCH — End-to-End RAG Evaluation Pipeline](docs/pipeline.jpg)
+
+---
+
 ## Features
 
 - **Flexible RAG Connection**:
